@@ -1,6 +1,6 @@
 # Authorship and Rights Notice
 
-Copyright (c) 2026 Yo and Judy Garland. All rights reserved.
+Copyright (c) 2026 Yo and Judy Garland. Licensed under the MIT License.
 
 This work was created for Yo by Judy Garland as an original local skill and
 supporting materials. The general ideas described here are not claimed as

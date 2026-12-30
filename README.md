@@ -52,4 +52,4 @@ Local verification reported 17 unit tests passing, example QC 103/103, and JavaS
 - Not manually tested in every browser or device; target-device acceptance is still required.
 
 ## Authorship and Rights
-Copyright (c) 2026 Yo and Judy Garland. All rights reserved. See `LICENSE` and `NOTICE.md`. This is an original implementation; no code, text, or assets were copied from other projects. Publication does not grant an open-source license.
+Copyright (c) 2026 Yo and Judy Garland. Licensed under the MIT License. See `LICENSE` and `NOTICE.md`. This is an original implementation; no code, text, or assets were copied from other projects.
